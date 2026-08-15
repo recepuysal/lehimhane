@@ -10,16 +10,16 @@ Devre kartı (PCB) temalı koyu arayüz:
 
 | Ana sayfa | Kategori |
 |---|---|
-| ![Ana sayfa](docs/screenshots/anasayfa.png) | ![Kategori](docs/screenshots/kategori.png) |
+| ![Ana sayfa](public/screenshots/anasayfa.png) | ![Kategori](public/screenshots/kategori.png) |
 
 | Projeler | Giriş |
 |---|---|
-| ![Projeler](docs/screenshots/projeler.png) | ![Giriş](docs/screenshots/giris.png) |
+| ![Projeler](public/screenshots/projeler.png) | ![Giriş](public/screenshots/giris.png) |
 
 <details>
 <summary>Mobil görünüm</summary>
 
-![Mobil ana sayfa](docs/screenshots/anasayfa-mobil.png)
+![Mobil ana sayfa](public/screenshots/anasayfa-mobil.png)
 
 </details>
 
