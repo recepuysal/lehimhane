@@ -4,6 +4,25 @@ Elektronikçiler ve hobiciler için forum. Arduino, Raspberry Pi, STM32, PCB ve 
 
 **Alan adı (hedef):** [lehimhane.com](https://lehimhane.com)
 
+## Ekran görüntüleri
+
+Devre kartı (PCB) temalı koyu arayüz:
+
+| Ana sayfa | Kategori |
+|---|---|
+| ![Ana sayfa](docs/screenshots/anasayfa.png) | ![Kategori](docs/screenshots/kategori.png) |
+
+| Projeler | Giriş |
+|---|---|
+| ![Projeler](docs/screenshots/projeler.png) | ![Giriş](docs/screenshots/giris.png) |
+
+<details>
+<summary>Mobil görünüm</summary>
+
+![Mobil ana sayfa](docs/screenshots/anasayfa-mobil.png)
+
+</details>
+
 ## Özellikler
 
 - Elektronik kategorileri
