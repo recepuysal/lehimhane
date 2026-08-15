@@ -188,6 +188,17 @@ async function main() {
       stepTitle: "Python ile pin aç/kapa",
       stepBody: "gpiozero ile OUT pin; aktif-low invert.",
     },
+    {
+      title: "DS18B20 ile Sıcaklık Loglayıcı (deneme)",
+      summary:
+        "ESP32 + DS18B20 ile sıcaklık okuyup seri porta ve SD karta CSV olarak loglayan basit istasyon.",
+      body: "ESP32 üzerinde tek telli (OneWire) DS18B20 sensörüyle sıcaklık okuma.\n\n**Gerekenler:** ESP32, DS18B20, 4.7kΩ pull-up direnç, SD kart modülü (opsiyonel).\n\nBu, yeni PCB temalı arayüzü denemek için eklenmiş örnek bir projedir.",
+      platform: "ESP32",
+      status: "bitti",
+      coverUrl: "/demo/ds18b20.png",
+      stepTitle: "Sensörü bağla ve oku",
+      stepBody: "DS18B20 veri hattını 4.7kΩ pull-up ile 3.3V'a çek, ESP32'de OneWire + DallasTemperature kütüphaneleriyle sıcaklığı oku ve Serial.println ile yazdır.",
+    },
   ];
 
   for (const project of demoProjects) {
